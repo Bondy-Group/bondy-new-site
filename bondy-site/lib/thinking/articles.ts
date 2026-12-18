@@ -210,7 +210,7 @@ For senior roles in Buenos Aires working for a US company, competitive total com
 </ul>
 
 <h2>What slows searches down</h2>
-<p>After running technical searches in Argentina for over 17 years, these are the patterns that consistently delay or kill a hire:</p>
+<p>After running technical searches in Argentina for over 18 years, these are the patterns that consistently delay or kill a hire:</p>
 <ul>
 <li><strong>Briefs that change mid-search.</strong> When the role shifts after sourcing has started, you don't just lose time — you lose candidates who were qualified for the original role and now aren't.</li>
 <li><strong>Interview processes with too many rounds.</strong> More than three interviews for a senior engineer is unusual. More than four is a signal that the company can't decide.</li>
@@ -501,7 +501,7 @@ For senior roles in Buenos Aires working for a US company, competitive total com
 <h2>The organizational psychology angle</h2>
 <p>My background is in organizational psychology, which shapes how I think about this. A job description is a behavioral expectation document. When it's written well, it describes what a person needs to do, how they need to interact, and what outcomes they're responsible for. Most of them aren't written well.</p>
 <p>The diagnostic is a structured process to extract the behavioral expectations that the job description didn't capture. Not the technical requirements — those are usually fine. The working style, the cultural fit, the team dynamics, the decision-making model.</p>
-<p>In 17 years of technical recruiting, most early exits — the hires that are gone by month six — were not failures of technical assessment. The person could code. They couldn't communicate the way the team needed them to communicate. Or they needed more structure than the role provided. Or the role scope changed two months in and they weren't built for ambiguity. These mismatches are predictable before the hire is made if you ask the right questions.</p>
+<p>In 18 years of technical recruiting, most early exits — the hires that are gone by month six — were not failures of technical assessment. The person could code. They couldn't communicate the way the team needed them to communicate. Or they needed more structure than the role provided. Or the role scope changed two months in and they weren't built for ambiguity. These mismatches are predictable before the hire is made if you ask the right questions.</p>
 
 <h2>What clients can do before calling us</h2>
 <p>If you're considering a technical search in Argentina and want to start the diagnostic work before engaging a firm, these are the questions worth answering internally:</p>
@@ -869,7 +869,7 @@ Para roles senior en Buenos Aires trabajando para una empresa de EE.UU., la comp
 <h2>El ángulo de la psicología organizacional</h2>
 <p>Mi formación es en psicología organizacional, y eso moldea cómo pienso en esto. Una job description es un documento de expectativas de comportamiento. Cuando está bien escrito, describe lo que una persona necesita hacer, cómo necesita interactuar y por qué resultados es responsable. La mayoría no están bien escritas.</p>
 <p>El diagnóstico es un proceso estructurado para extraer las expectativas de comportamiento que la job description no capturó. No los requisitos técnicos — esos generalmente están bien. El estilo de trabajo, el encaje organizacional, la dinámica del equipo, el modelo de toma de decisiones.</p>
-<p>En 17 años de recruiting técnico, la mayoría de las salidas tempranas — las contrataciones que se van antes de los seis meses — no fueron fracasos de evaluación técnica. La persona podía programar. No podía comunicarse de la manera que el equipo necesitaba. O necesitaba más estructura de la que el rol provea. O el rol cambió dos meses después y no estaban construidos para la ambigüedad. Estos desajustes son predecibles antes de que se haga la contratación si hacés las preguntas correctas.</p>
+<p>En 18 años de recruiting técnico, la mayoría de las salidas tempranas — las contrataciones que se van antes de los seis meses — no fueron fracasos de evaluación técnica. La persona podía programar. No podía comunicarse de la manera que el equipo necesitaba. O necesitaba más estructura de la que el rol provea. O el rol cambió dos meses después y no estaban construidos para la ambigüedad. Estos desajustes son predecibles antes de que se haga la contratación si hacés las preguntas correctas.</p>
 
 <h2>Qué pueden hacer los clientes antes de llamarnos</h2>
 <p>Si estás considerando una búsqueda técnica en Argentina y querés empezar el trabajo de diagnóstico antes de contactar una firma, estas son las preguntas que vale la pena responder internamente:</p>

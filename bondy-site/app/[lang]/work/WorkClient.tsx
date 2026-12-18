@@ -68,13 +68,13 @@ const stats = {
     { value: '450+', label: 'Hirings completed',     sub: 'since 2008' },
     { value: '70+',  label: 'Client companies',      sub: 'across 3 continents' },
     { value: '94%',  label: 'Retention at 6 months', sub: 'industry avg: ~60%' },
-    { value: '16',   label: 'Years in market',        sub: 'founded Buenos Aires, 2008' },
+    { value: '18',   label: 'Years in market',        sub: 'founded Buenos Aires, 2008' },
   ],
   es: [
     { value: '450+', label: 'Contrataciones realizadas', sub: 'desde 2008' },
     { value: '70+',  label: 'Empresas clientes',         sub: 'en 3 continentes' },
     { value: '94%',  label: 'Retención a 6 meses',       sub: 'promedio industria: ~60%' },
-    { value: '16',   label: 'Años en el mercado',         sub: 'fundada Buenos Aires, 2008' },
+    { value: '18',   label: 'Años en el mercado',         sub: 'fundada Buenos Aires, 2008' },
   ],
 }
 

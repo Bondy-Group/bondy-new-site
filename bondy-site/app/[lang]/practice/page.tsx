@@ -598,13 +598,13 @@ export default function PracticePage({ params }: { params: { lang: Lang } }) {
         </h2>
         <p style={{ fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif", fontSize: '14px', lineHeight: 1.8, color: tw.inkSub, maxWidth: '640px', marginBottom: '0' }}>
           {es
-            ? 'La mayoría de las empresas toman decisiones de hiring sin ningún dato de mercado. Te damos la inteligencia para contratar mejor — basada en 17 años de sourcing activo en el ecosistema tech de LATAM.'
-            : "Most companies make hiring decisions with no market data at all. We give you the intelligence to hire smarter — based on 17 years of active sourcing across LATAM's tech ecosystem."}
+            ? 'La mayoría de las empresas toman decisiones de hiring sin ningún dato de mercado. Te damos la inteligencia para contratar mejor — basada en 18 años de sourcing activo en el ecosistema tech de LATAM.'
+            : "Most companies make hiring decisions with no market data at all. We give you the intelligence to hire smarter — based on 18 years of active sourcing across LATAM's tech ecosystem."}
         </p>
 
         <div className="tw-stats">
           {[
-            { n: '17+', label: es ? 'Años de datos de mercado activos en tech LATAM' : 'Years of active market data across LATAM tech' },
+            { n: '18+', label: es ? 'Años de datos de mercado activos en tech LATAM' : 'Years of active market data across LATAM tech' },
             { n: '1 de cada 4', label: es ? 'Nuestro benchmark: si menos de 1 de cada 4 avanza, paramos y realineamos' : 'Our benchmark: if less than 1 in 4 advance, we stop and realign' },
             { n: 'A → IPO', label: es ? 'Clientes en todas las etapas de crecimiento' : 'Clients across every growth stage' },
           ].map((stat) => (
