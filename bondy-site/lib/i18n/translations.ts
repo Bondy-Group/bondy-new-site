@@ -80,7 +80,7 @@ export const translations = {
       },
       stats: {
         experience: { value: '18', sup: '+', desc: 'years in technical recruitment' },
-        speed:      { value: '5-7', sup: 'd', desc: 'to your first qualified candidate' },
+        speed:      { value: '2-5', sup: 'd', desc: 'to your first qualified candidate' },
         retention:  { value: '94', sup: '%', desc: 'of placements still in role at 6 months' },
         method:     { title: 'The Bondy\nMethod™', desc: 'A proprietary framework for technical hiring' },
       },
@@ -96,7 +96,7 @@ export const translations = {
         items: [
           {
             n: '01', title: 'Hunting',
-            body: "You need someone hired this quarter. We take ownership of the entire search and deliver a shortlist of pre-interviewed candidates within 5 to 7 business days, with a 3-month guarantee on every placement.",
+            body: "You need someone hired this quarter. We take ownership of the entire search and deliver a shortlist of pre-interviewed candidates within 2 to 5 business days, with a 30-to-90-day guarantee on every placement.",
             cta: 'Learn more →',
           },
           {
@@ -156,29 +156,29 @@ export const translations = {
       timelineLabel: 'Timeline',
       steps: [
         {
-          n: '01', title: 'Brief', time: '1–2 days',
+          n: '01', title: 'Brief', time: '',
           subtitle: "We don't start recruiting. We start thinking.",
           body: "Before we open any search, we sit with you and pressure-test the brief. Most hiring failures happen at the definition stage — not the sourcing stage. What level of seniority? What work modality? What skills are truly essential versus nice-to-have? What offer will be attractive to the right person? We help you answer all of this before we move.",
         },
         {
-          n: '02', title: 'Strategy', time: '1–2 days',
+          n: '02', title: 'Strategy', time: '',
           subtitle: 'Every profile requires a different approach.',
           body: "We analyze the labor market for this specific profile and design a sourcing strategy accordingly. We select the right channels, build a target list, and develop a plan to approach the highest-potential candidates. There are no templates here. A senior Rust engineer and a Head of Engineering require completely different strategies — and we know the difference.",
         },
         {
-          n: '03', title: 'Search', time: '3–5 days',
+          n: '03', title: 'Search', time: '',
           subtitle: 'Active sourcing. No job posts, no passive waiting.',
           body: "We go find the people you need. Direct outreach, warm introductions, deep network activation. Every candidate is assessed against the brief — not just their resume, but their trajectory, their motivations, and whether this role is genuinely the right next step for them. We interview before you do.",
         },
         {
-          n: '04', title: 'Shortlist', time: '5–7 days total',
+          n: '04', title: 'Shortlist', time: '2-5 business days total',
           subtitle: 'Not resumes. Candidates.',
           body: "What you receive is a curated shortlist of pre-interviewed candidates, each with a full report that covers what the CV never shows. Their technical depth, their communication style, what they're optimizing for in their next role, and why we believe they're the right fit. You walk into every interview knowing exactly who you're talking to.",
         },
         {
           n: '05', title: 'Close', time: 'Until done',
           subtitle: "We don't disappear after the shortlist.",
-          body: "We stay through the offer stage. We help you calibrate the offer, anticipate counteroffers, and navigate the final decision. Every placed candidate comes with a 3-month guarantee — because we stand behind our work. And because we've been wrong before, and learned exactly how to be less wrong.",
+          body: "We stay through the offer stage. We help you calibrate the offer, anticipate counteroffers, and navigate the final decision. Every placed candidate comes with a 30-to-90-day guarantee, because we stand behind our work. And because we've been wrong before, and learned exactly how to be less wrong.",
         },
       ],
       cta: {
@@ -461,7 +461,7 @@ export const translations = {
           { n: '01', title: 'Diagnostic before prescription', body: "We don't open a search without understanding why it's being opened. The problem a company thinks it has is often not the problem it actually has. We take the time to find out." },
           { n: '02', title: 'Fewer, better candidates',      body: "Volume is not a strategy. Every candidate we send is one we would hire ourselves if we were in your seat. This standard makes us slower and better." },
           { n: '03', title: 'Radical honesty with clients',  body: "If your offer isn't competitive, we'll tell you. If the role definition is attracting the wrong profiles, we'll tell that too. Our job is to help you hire well — not to confirm your assumptions." },
-          { n: '04', title: 'We stand behind our work',      body: "Every placement comes with a 3-month guarantee. Not because we're required to offer it, but because it forces us to be honest about fit. If it doesn't work out, we search again." },
+          { n: '04', title: 'We stand behind our work',      body: "Every placement comes with a 30-to-90-day guarantee. Not because we're required to offer it, but because it forces us to be honest about fit. If it doesn't work out, we search again." },
           { n: '05', title: 'Recruiting is a discipline',    body: "We approach technical hiring as applied organizational psychology — with hypotheses, data, and rigorous analysis. Not gut feel, not hustle, not volume. A method." },
         ],
       },
@@ -640,7 +640,7 @@ export const translations = {
       },
       stats: {
         experience: { value: '18', sup: '+', desc: 'años en reclutamiento técnico' },
-        speed:      { value: '5-7', sup: 'd', desc: 'hasta tu primera terna calificada' },
+        speed:      { value: '2-5', sup: 'd', desc: 'hasta tu primera terna calificada' },
         retention:  { value: '94', sup: '%', desc: 'de los perfiles siguen en el puesto a los 6 meses' },
         method:     { title: 'El Método\nBondy™', desc: 'Un framework propietario de contratación técnica' },
       },
@@ -656,7 +656,7 @@ export const translations = {
         items: [
           {
             n: '01', title: 'Hunting',
-            body: 'Necesitás contratar este trimestre. Nos hacemos cargo de toda la búsqueda y entregamos una terna de candidatos pre-entrevistados en 5 a 7 días hábiles, con garantía de 3 meses en cada colocación.',
+            body: 'Necesitás contratar este trimestre. Nos hacemos cargo de toda la búsqueda y entregamos una terna de candidatos pre-entrevistados en 2 a 5 días hábiles, con garantía de 30 a 90 días en cada colocación.',
             cta: 'Ver más →',
           },
           {
@@ -715,29 +715,29 @@ export const translations = {
       timelineLabel: 'Timeline',
       steps: [
         {
-          n: '01', title: 'Brief', time: '1–2 días',
+          n: '01', title: 'Brief', time: '',
           subtitle: 'No empezamos a reclutar. Empezamos a pensar.',
           body: 'Antes de abrir cualquier búsqueda, nos sentamos con vos a poner a prueba el brief. La mayoría de los fracasos en contratación ocurren en la etapa de definición — no en el sourcing. ¿Qué nivel de seniority? ¿Qué modalidad de trabajo? ¿Qué habilidades son realmente esenciales y cuáles son nice-to-have? ¿Qué oferta va a ser atractiva para la persona correcta? Te ayudamos a responder todo esto antes de movernos.',
         },
         {
-          n: '02', title: 'Estrategia', time: '1–2 días',
+          n: '02', title: 'Estrategia', time: '',
           subtitle: 'Cada perfil requiere un approach diferente.',
           body: 'Analizamos el mercado laboral para este perfil específico y diseñamos una estrategia de sourcing en consecuencia. Seleccionamos los canales correctos, construimos una lista de targets y desarrollamos un plan para abordar a los candidatos de mayor potencial. No hay templates acá. Un ingeniero senior de Rust y un Head of Engineering requieren estrategias completamente diferentes — y sabemos la diferencia.',
         },
         {
-          n: '03', title: 'Búsqueda', time: '3–5 días',
+          n: '03', title: 'Búsqueda', time: '',
           subtitle: 'Sourcing activo. Sin job posts, sin espera pasiva.',
           body: 'Salimos a buscar a las personas que necesitás. Outreach directo, presentaciones calientes, activación profunda de la red. Cada candidato es evaluado contra el brief — no sólo su CV, sino su trayectoria, sus motivaciones y si este rol es genuinamente el próximo paso correcto para ellos. Nosotros entrevistamos antes que vos.',
         },
         {
-          n: '04', title: 'Terna', time: '5–7 días en total',
+          n: '04', title: 'Terna', time: '2-5 días hábiles en total',
           subtitle: 'No CVs. Candidatos.',
           body: 'Lo que recibís es una terna curada de candidatos pre-entrevistados, cada uno con un reporte completo que cubre lo que el CV nunca muestra. Su profundidad técnica, su estilo de comunicación, qué están optimizando en su próximo rol y por qué creemos que son el fit correcto. Entrás a cada entrevista sabiendo exactamente con quién estás hablando.',
         },
         {
           n: '05', title: 'Cierre', time: 'Hasta que esté listo',
           subtitle: 'No desaparecemos después de la terna.',
-          body: 'Nos quedamos hasta la etapa de oferta. Te ayudamos a calibrar la propuesta, anticipar contraofertas y navegar la decisión final. Cada candidato colocado tiene una garantía de 3 meses — porque respaldamos nuestro trabajo. Y porque nos hemos equivocado antes, y aprendimos exactamente cómo equivocarnos menos.',
+          body: 'Nos quedamos hasta la etapa de oferta. Te ayudamos a calibrar la propuesta, anticipar contraofertas y navegar la decisión final. Cada candidato colocado tiene una garantía de 30 a 90 días, porque respaldamos nuestro trabajo. Y porque nos hemos equivocado antes, y aprendimos exactamente cómo equivocarnos menos.',
         },
       ],
       cta: {
@@ -1017,7 +1017,7 @@ export const translations = {
           { n: '01', title: 'Diagnóstico antes que prescripción',  body: 'No abrimos una búsqueda sin entender por qué se está abriendo. El problema que una empresa cree tener a menudo no es el problema real. Nos tomamos el tiempo de descubrirlo.' },
           { n: '02', title: 'Menos candidatos, mejores candidatos', body: 'El volumen no es una estrategia. Cada candidato que enviamos es uno que contrataríamos nosotros si estuviéramos en tu lugar. Este estándar nos hace más lentos y mejores.' },
           { n: '03', title: 'Honestidad radical con los clientes',  body: 'Si tu oferta no es competitiva, te lo decimos. Si la definición del rol está atrayendo los perfiles equivocados, también. Nuestro trabajo es ayudarte a contratar bien — no confirmar tus suposiciones.' },
-          { n: '04', title: 'Respaldamos nuestro trabajo',          body: 'Cada colocación tiene una garantía de 3 meses. No porque lo tengamos que ofrecer, sino porque nos obliga a ser honestos sobre el fit. Si no funciona, buscamos de nuevo.' },
+          { n: '04', title: 'Respaldamos nuestro trabajo',          body: 'Cada colocación tiene una garantía de 30 a 90 días. No porque lo tengamos que ofrecer, sino porque nos obliga a ser honestos sobre el fit. Si no funciona, buscamos de nuevo.' },
           { n: '05', title: 'Contratar es una disciplina',          body: 'Abordamos la contratación técnica como psicología organizacional aplicada — con hipótesis, datos y análisis riguroso. No intuición, no volumen. Un método.' },
         ],
       },
