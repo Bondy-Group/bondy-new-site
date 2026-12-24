@@ -108,7 +108,7 @@ export default function Home({ params }: { params: { lang: Lang } }) {
         meta={[
           { n: '18', label: lang === 'es' ? 'años' : 'years' },
           { n: '94%', label: lang === 'es' ? 'de retención' : 'retention' },
-          { n: lang === 'es' ? '5-7 días' : '5-7 days', label: lang === 'es' ? 'hasta la terna' : 'to shortlist' },
+          { n: lang === 'es' ? '2-5 días' : '2-5 days', label: lang === 'es' ? 'hasta la terna' : 'to shortlist' },
           { label: 'Buenos Aires', separatorBefore: true },
           { label: lang === 'es' ? 'Remoto en LATAM' : 'Remote in LATAM' },
         ]}
@@ -265,7 +265,7 @@ export default function Home({ params }: { params: { lang: Lang } }) {
                   name: 'How long does it take to hire an engineer in Argentina?',
                   acceptedAnswer: {
                     '@type': 'Answer',
-                    text: "Most of our searches reach a qualified shortlist in 5 to 7 business days. From kickoff to accepted offer, expect 3 to 6 weeks — depending on role complexity and how fast your interview process moves. We don't pad timelines. We also don't rush them.",
+                    text: "Most of our searches reach a qualified shortlist in 2 to 5 business days. From kickoff to accepted offer, expect 3 to 6 weeks, depending on role complexity and how fast your interview process moves. We don't pad timelines. We also don't rush them.",
                   },
                 },
                 {
