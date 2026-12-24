@@ -4,13 +4,31 @@
 
 /*
   ⚠️  FUENTES — Special Elite self-hosted via @font-face en /public/fonts/
-  Plus Jakarta Sans cargada via Google Fonts @import (body/labels/UI — Brand v4 actualizado 16/04/2026).
+  Plus Jakarta Sans self-hosted via @font-face (body/labels/UI — Brand v4 actualizado 16/04/2026).
+  Antes venia por @import de Google Fonts, pero quedaba despues de las reglas de Tailwind y el
+  navegador lo ignoraba: el sitio mostraba la fuente del sistema. NO volver a usar @import aca.
   Courier Prime removida — reemplazada por Plus Jakarta Sans.
-  NO agregar next/font/google para Special Elite — usa @font-face abajo.
+  NO agregar next/font/google para estas fuentes — usan @font-face abajo.
 */
 
-/* Plus Jakarta Sans — body, labels, UI (weights 400 + 500) */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500&display=swap');
+/* Plus Jakarta Sans — body, labels, UI (variable, OFL: /public/fonts/plus-jakarta-sans-OFL.txt) */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/plus-jakarta-sans-latin-ext.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
 
 @font-face {
   font-family: 'Special Elite';
@@ -93,13 +111,6 @@
   .text-balance {
     text-wrap: balance;
   }
-}
-
-/* ── We're hiring · pulse ring animation ── */
-@keyframes bondyPulseRing {
-  0%   { transform: scale(1);   opacity: 0.6; }
-  80%  { transform: scale(2.8); opacity: 0;   }
-  100% { transform: scale(2.8); opacity: 0;   }
 }
 
 /* ── Bondy refresh — HeroV2 responsive grid ── */
