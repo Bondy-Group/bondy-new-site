@@ -103,14 +103,14 @@ export default function Home({ params }: { params: { lang: Lang } }) {
         }
         underlineWidth={320}
         body={h.hero.body}
-        primaryCta={{ label: h.hero.cta_primary.replace(/\s*[↗→]\s*$/, ''), href: lk('/contact') }}
-        secondaryCta={{ label: h.hero.cta_secondary.replace(/\s*[↗→]\s*$/, ''), href: lk('/method') }}
+        primaryCta={{ label: h.hero.cta_primary, href: lk('/contact') }}
+        secondaryCta={{ label: h.hero.cta_secondary, href: lk('/method') }}
         meta={[
-          { n: '18', label: lang === 'es' ? 'Años' : 'Years' },
-          { n: '94%', label: lang === 'es' ? 'Retención' : 'Retention' },
-          { n: '5–7d', label: lang === 'es' ? 'Shortlist' : 'Shortlist' },
+          { n: '18', label: lang === 'es' ? 'años' : 'years' },
+          { n: '94%', label: lang === 'es' ? 'de retención' : 'retention' },
+          { n: lang === 'es' ? '5-7 días' : '5-7 days', label: lang === 'es' ? 'hasta la terna' : 'to shortlist' },
           { label: 'Buenos Aires', separatorBefore: true },
-          { label: lang === 'es' ? 'Remoto · LATAM' : 'Remote · LATAM' },
+          { label: lang === 'es' ? 'Remoto en LATAM' : 'Remote in LATAM' },
         ]}
       />
 
@@ -127,9 +127,6 @@ export default function Home({ params }: { params: { lang: Lang } }) {
               borderRight: i < 2 ? `1px solid ${tw.rule}` : 'none',
               background: tw.white,
             }}>
-              <span style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.15em', textTransform: 'uppercase', color: tw.inkFaint, display: 'block', marginBottom: '1.5rem' }}>
-                {s.label}
-              </span>
               <div style={{ fontFamily: serif, fontSize: 'clamp(3rem,5vw,4.5rem)', lineHeight: 1, color: tw.inkMid }} className="tw-ink">
                 {s.value}<span style={{ color: tw.green, fontSize: '0.45em' }}>{s.sup}</span>
               </div>
@@ -137,9 +134,6 @@ export default function Home({ params }: { params: { lang: Lang } }) {
             </div>
           ))}
           <div style={{ padding: '3rem clamp(1.25rem,3vw,3rem)', background: tw.bg }}>
-            <span style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.15em', textTransform: 'uppercase', color: tw.inkFaint, display: 'block', marginBottom: '1.5rem' }}>
-              {h.stats.method.label}
-            </span>
             <div style={{ fontFamily: serif, fontSize: 'clamp(1.8rem,3vw,2.4rem)', lineHeight: 1.15, color: tw.green }} className="tw-ink">
               {h.stats.method.title.split('\n').map((line: string, i: number) => <span key={i}>{line}{i === 0 && <br />}</span>)}
             </div>
@@ -151,9 +145,6 @@ export default function Home({ params }: { params: { lang: Lang } }) {
       {/* ── STATEMENT ── */}
       <section style={{ padding: '5rem clamp(1.25rem,5vw,4rem)', borderBottom: `1px solid ${tw.rule}` }}>
         <div style={{ maxWidth: '860px' }}>
-          <div style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.18em', textTransform: 'uppercase', color: tw.green, marginBottom: '2.5rem' }}>
-            {h.statement.label}
-          </div>
           <h2 style={{ fontFamily: serif, fontSize: 'clamp(2rem,4vw,3.5rem)', lineHeight: 1.1, color: tw.inkMid, marginBottom: '0.5rem' }} className="tw-ink">
             {h.statement.h2_1}<br />
             {h.statement.h2_2} {h.statement.h2_em}
@@ -169,7 +160,7 @@ export default function Home({ params }: { params: { lang: Lang } }) {
       {/* ── SERVICES (refresh — Friendly cards w/ tools DNA) ── */}
       <div style={{ padding: '0 clamp(1.5rem, 5vw, 56px)' }}>
         <SectionBar
-          label={lang === 'es' ? '— Tres maneras de trabajar' : '— Three ways we work'}
+          label={lang === 'es' ? 'Tres maneras de trabajar' : 'Three ways we work'}
           right={lang === 'es' ? '03 MODOS' : '03 SHOWING'}
         />
       </div>
@@ -177,19 +168,13 @@ export default function Home({ params }: { params: { lang: Lang } }) {
         <div className="bondy-friendly-grid" style={{ padding: '28px clamp(1.5rem, 5vw, 56px) 40px' }}>
           {h.services.items.map((svc, i) => {
             const slugs = ['hunting', 'pipeline', 'rpo'] as const
-            const kickers = lang === 'es'
-              ? ['Core · Dedicado', 'Lightweight · 3–5d', 'Embedded · 3+ meses']
-              : ['Core · Dedicated', 'Lightweight · 3–5d', 'Embedded · 3+ months']
-            const statuses = ['ACTIVE · CORE', 'ACTIVE · LIGHT', 'ACTIVE · RPO']
             const cleanTitle = svc.title.replace(/\n/g, ' ').trim()
             return (
               <FriendlyCard
                 key={svc.n}
                 n={svc.n}
-                kicker={kickers[i]}
                 title={cleanTitle}
                 accent="."
-                status={statuses[i]}
                 body={svc.body}
                 cta={(lang === 'es' ? 'Ver ' : 'Learn ') + cleanTitle.toLowerCase()}
                 href={lk(`/services#${slugs[i]}`)}
@@ -204,17 +189,13 @@ export default function Home({ params }: { params: { lang: Lang } }) {
       <section style={{ borderBottom: `1px solid ${tw.rule}` }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px,1fr))' }}>
           <div style={{ padding: '4rem clamp(1.25rem,4vw,3.5rem)', borderRight: `1px solid ${tw.rule}`, background: tw.white }}>
-            <div style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.18em', textTransform: 'uppercase', color: tw.green, marginBottom: '2.5rem' }}>
-              {h.method.label}
-            </div>
             <h2 style={{ fontFamily: serif, fontSize: 'clamp(2rem,3.5vw,3rem)', lineHeight: 1.1, color: tw.inkMid, marginBottom: '0.5rem' }} className="tw-ink">
               {h.method.h2_1}<br />{h.method.h2_2} {h.method.h2_em}
             </h2>
             <TwUnderline width={200} />
-            <p style={{ fontFamily: mono, fontSize: '14px', color: tw.inkSub, lineHeight: 1.78, marginTop: '2rem', marginBottom: '1.25rem', maxWidth: '380px' }}>{h.method.p1}</p>
-            <p style={{ fontFamily: mono, fontSize: '14px', color: tw.inkSub, lineHeight: 1.78, marginBottom: '3rem', maxWidth: '380px' }}>{h.method.p2}</p>
+            <p style={{ fontFamily: mono, fontSize: '14px', color: tw.inkSub, lineHeight: 1.78, marginTop: '2rem', marginBottom: '3rem', maxWidth: '380px' }}>{h.method.p1}</p>
             <Link href={lk('/method')} style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.12em', textTransform: 'uppercase', color: tw.green, textDecoration: 'none' }}>
-              {h.method.cta} →
+              {h.method.cta}
             </Link>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column' }}>
@@ -233,10 +214,7 @@ export default function Home({ params }: { params: { lang: Lang } }) {
 
       {/* ── 1 IN 4 PRINCIPLE ── */}
       <section style={{ background: tw.white, padding: '3.5rem clamp(1.25rem,5vw,4rem)', borderBottom: `1px solid ${tw.rule}` }}>
-        <div style={{ maxWidth: '760px', display: 'flex', gap: '2.5rem', alignItems: 'flex-start' }}>
-          <div style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.2em', textTransform: 'uppercase', color: tw.green, flexShrink: 0, paddingTop: '4px' }}>
-            {lang === 'es' ? 'Principio' : 'Principle'}
-          </div>
+        <div style={{ maxWidth: '760px' }}>
           <div style={{ borderLeft: `2px solid rgba(74,140,64,0.3)`, paddingLeft: '1.5rem' }}>
             <p style={{ fontFamily: serif, fontSize: 'clamp(1.1rem,2vw,1.5rem)', fontWeight: 400, lineHeight: 1.4, color: tw.inkMid, marginBottom: '0.75rem' }} className="tw-ink">
               {lang === 'es'
@@ -245,8 +223,8 @@ export default function Home({ params }: { params: { lang: Lang } }) {
             </p>
             <p style={{ fontFamily: mono, fontSize: '14px', lineHeight: 1.75, color: tw.inkSub }}>
               {lang === 'es'
-                ? 'No mandamos más volumen. Nos sentamos con el cliente a realinear el brief. Es la única forma de proteger la calidad del proceso.'
-                : "We don't send more volume. We sit with the client to realign the brief. It's the only way to protect the quality of the process."}
+                ? 'En vez de mandar más volumen, nos sentamos con el cliente a realinear el brief, porque es la única forma de proteger la calidad del proceso.'
+                : "Instead of sending more volume, we sit with the client to realign the brief, because it's the only way to protect the quality of the process."}
             </p>
           </div>
         </div>
@@ -254,9 +232,6 @@ export default function Home({ params }: { params: { lang: Lang } }) {
 
       {/* ── FINAL CTA ── */}
       <section style={{ padding: '6rem clamp(1.25rem,5vw,4rem)', textAlign: 'center' }}>
-        <div style={{ fontFamily: mono, fontSize: '10px', letterSpacing: '0.18em', textTransform: 'uppercase', color: tw.green, marginBottom: '2rem' }}>
-          {h.finalCta.label}
-        </div>
         <h2 style={{ fontFamily: serif, fontSize: 'clamp(2.5rem,6vw,5rem)', lineHeight: 1.0, color: tw.inkMid, marginBottom: '0.5rem' }} className="tw-ink-heavy">
           {h.finalCta.h2_1}<br />{h.finalCta.h2_2} {h.finalCta.h2_em}
         </h2>
@@ -270,7 +245,7 @@ export default function Home({ params }: { params: { lang: Lang } }) {
           background: tw.green, color: '#fff',
           padding: '15px 40px', textDecoration: 'none',
         }}>
-          {h.finalCta.cta} →
+          {h.finalCta.cta}
         </Link>
       </section>
 

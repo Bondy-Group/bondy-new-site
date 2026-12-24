@@ -73,7 +73,8 @@ export function BondyUnderline({
 }
 
 /* ─────────────────────────────────────────────────────────────
- * Kicker — `— LABEL` with leading dash + uppercase tracking
+ * Kicker — uppercase label with a drawn leading line.
+ * The line is drawn here: don't add a dash to the text.
  * ─────────────────────────────────────────────────────────────*/
 export function Kicker({
   children,
@@ -205,7 +206,7 @@ export function Tag({
 }
 
 /* ─────────────────────────────────────────────────────────────
- * MetaRow — right-aligned metadata line like `18 · YEARS`
+ * MetaRow — right-aligned metadata line like `18 YEARS`
  * ─────────────────────────────────────────────────────────────*/
 export function MetaRow({
   n,
@@ -222,7 +223,7 @@ export function MetaRow({
         display: 'flex',
         justifyContent: align === 'right' ? 'flex-end' : 'flex-start',
         alignItems: 'baseline',
-        gap: 10,
+        gap: 6,
         fontFamily: fonts.body,
         fontSize: 10,
         letterSpacing: '0.16em',
@@ -232,7 +233,6 @@ export function MetaRow({
       }}
     >
       {n && <span style={{ color: tw.inkMid, fontWeight: 600 }}>{n}</span>}
-      {n && <span style={{ opacity: 0.5 }}>·</span>}
       <span>{label}</span>
     </div>
   )
@@ -403,7 +403,7 @@ export function FriendlyCard({
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'center',
-          marginBottom: 22,
+          marginBottom: kicker ? 22 : 0,
           minHeight: 22,
         }}
       >
@@ -425,7 +425,7 @@ export function FriendlyCard({
         {status && <Tag tone={statusTone}>{status}</Tag>}
       </div>
 
-      {kicker && <Kicker>— {kicker}</Kicker>}
+      {kicker && <Kicker>{kicker}</Kicker>}
 
       <h3
         style={{
@@ -478,7 +478,7 @@ export function FriendlyCard({
                 fontWeight: 500,
               }}
             >
-              {cta} →
+              {cta}
             </span>
           )}
           {counter && (

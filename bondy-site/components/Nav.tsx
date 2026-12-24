@@ -164,7 +164,7 @@ export default function Nav({ lang, tr }: NavProps) {
             </li>
           ))}
 
-          {/* We're hiring — top-level con dot pulsante */}
+          {/* We're hiring — top-level con punto verde */}
           {tr.weAreHiring && (
             <li>
               <Link
@@ -181,28 +181,7 @@ export default function Nav({ lang, tr }: NavProps) {
                   transition: 'color 0.18s',
                 }}
               >
-                <span style={{ position: 'relative', display: 'inline-flex', width: '8px', height: '8px' }}>
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      position: 'absolute',
-                      inset: 0,
-                      borderRadius: '50%',
-                      background: '#4A8C40',
-                      animation: 'bondyPulseRing 1.8s ease-out infinite',
-                      opacity: 0.6,
-                    }}
-                  />
-                  <span
-                    style={{
-                      position: 'relative',
-                      width: '8px',
-                      height: '8px',
-                      borderRadius: '50%',
-                      background: '#4A8C40',
-                    }}
-                  />
-                </span>
+                <span aria-hidden="true" style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#4A8C40', flexShrink: 0 }} />
                 {tr.weAreHiring}
               </Link>
             </li>
@@ -454,20 +433,7 @@ export default function Nav({ lang, tr }: NavProps) {
                 borderBottom: '1px solid #E8E4DE',
               }}
             >
-              <span style={{ position: 'relative', display: 'inline-flex', width: '8px', height: '8px' }}>
-                <span
-                  aria-hidden="true"
-                  style={{
-                    position: 'absolute',
-                    inset: 0,
-                    borderRadius: '50%',
-                    background: '#4A8C40',
-                    animation: 'bondyPulseRing 1.8s ease-out infinite',
-                    opacity: 0.6,
-                  }}
-                />
-                <span style={{ position: 'relative', width: '8px', height: '8px', borderRadius: '50%', background: '#4A8C40' }} />
-              </span>
+              <span aria-hidden="true" style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#4A8C40', flexShrink: 0 }} />
               {tr.weAreHiring}
             </Link>
           )}

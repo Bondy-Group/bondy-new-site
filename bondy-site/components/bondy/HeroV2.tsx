@@ -9,18 +9,18 @@
  *
  * Usage:
  *   <HeroV2
- *     kicker="Wearebondy.com · Est. 2008"
+ *     kicker="The standard for technical hiring"
  *     title={<>Technical <em>recruiting,</em><br/>built right.</>}
  *     underlineWidth={320}
  *     body="..."
  *     primaryCta={{ label: 'Talk to us', href: '/contact' }}
  *     secondaryCta={{ label: 'Our method', href: '/method' }}
  *     meta={[
- *       { n: '18', label: 'Years' },
- *       { n: '92%', label: 'Retention' },
- *       { n: '5–7d', label: 'Shortlist' },
+ *       { n: '18', label: 'years' },
+ *       { n: '94%', label: 'retention' },
+ *       { n: '5-7 days', label: 'to shortlist' },
  *       { label: 'Buenos Aires', separatorBefore: true },
- *       { label: 'Remote · LATAM' },
+ *       { label: 'Remote in LATAM' },
  *     ]}
  *   />
  */
@@ -76,7 +76,7 @@ export default function HeroV2({
     <section className="bondy-hero-v2" style={wrapperStyle}>
       <div className="bondy-hero-v2__grid">
         <div className="bondy-hero-v2__main">
-          {kicker && <Kicker>— {kicker}</Kicker>}
+          {kicker && <Kicker>{kicker}</Kicker>}
 
           <h1
             className="tw-ink-heavy bondy-hero-v2__title"
@@ -114,12 +114,12 @@ export default function HeroV2({
             <div style={{ display: 'flex', gap: 12, marginTop: 32, flexWrap: 'wrap' }}>
               {primaryCta && (
                 <Link href={primaryCta.href} style={ctaStyle('primary')}>
-                  {primaryCta.label} →
+                  {primaryCta.label}
                 </Link>
               )}
               {secondaryCta && (
                 <Link href={secondaryCta.href} style={ctaStyle('ghost')}>
-                  {secondaryCta.label} →
+                  {secondaryCta.label}
                 </Link>
               )}
             </div>
