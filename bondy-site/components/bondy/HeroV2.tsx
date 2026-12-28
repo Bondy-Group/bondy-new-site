@@ -18,7 +18,7 @@
  *     meta={[
  *       { n: '18', label: 'years' },
  *       { n: '94%', label: 'retention' },
- *       { n: '5-7 days', label: 'to shortlist' },
+ *       { n: '2-5 days', label: 'to shortlist' },
  *       { label: 'Buenos Aires', separatorBefore: true },
  *       { label: 'Remote in LATAM' },
  *     ]}

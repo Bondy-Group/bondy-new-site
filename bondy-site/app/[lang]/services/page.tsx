@@ -57,7 +57,7 @@ export default function ServicesPage({ params }: { params: { lang: Lang } }) {
     '@type': 'ItemList',
     name: 'Bondy — Services',
     itemListElement: [
-      { name: 'Hunting', description: 'Dedicated technical search with a curated shortlist of pre-interviewed candidates within 5 to 7 business days. 3-month guarantee on every placement.', serviceType: 'Technical Recruiting', anchor: 'hunting' },
+      { name: 'Hunting', description: 'Dedicated technical search with a curated shortlist of pre-interviewed candidates within 2 to 5 business days. 30-to-90-day guarantee on every placement.', serviceType: 'Technical Recruiting', anchor: 'hunting' },
       { name: 'Talent Pipeline', description: 'Curated list of pre-vetted, ready-to-contact candidates selected to spec, not to volume. Lightweight 3 to 5 day delivery.', serviceType: 'Tech Sourcing', anchor: 'pipeline' },
       { name: 'RPO', description: 'Embedded recruiter inside your team for 3+ months. Market insights in real time, full transparency, no agency markup.', serviceType: 'Recruitment Process Outsourcing', anchor: 'rpo' },
       { name: 'Staffing Partner Program', description: 'White-label technical recruiting for staffing companies that need senior engineering search delivered to their clients under their brand.', serviceType: 'Staffing Partnership', anchor: 'staffing' },

@@ -126,21 +126,23 @@ export default function MethodPage({ params }: { params: { lang: Lang } }) {
                 <p style={{ fontFamily: mono, fontSize: '14.5px', lineHeight: 1.78, color: tw.inkSub, flexGrow: 1, marginBottom: '24px' }}>
                   {step.body}
                 </p>
-                {/* Footer: timeline */}
-                <div style={{
-                  borderTop: `1px solid ${tw.rule}`,
-                  paddingTop: '14px',
-                  display: 'flex',
-                  justifyContent: 'space-between',
-                  alignItems: 'center',
-                }}>
-                  <span style={{ fontFamily: mono, fontSize: '9.5px', letterSpacing: '0.18em', textTransform: 'uppercase', color: tw.inkFaint, fontWeight: 500 }}>
-                    {m.timelineLabel}
-                  </span>
-                  <span style={{ fontFamily: mono, fontSize: '11px', color: tw.inkSub, letterSpacing: '0.04em' }}>
-                    {step.time}
-                  </span>
-                </div>
+                {/* Footer: timeline (only on steps that state one) */}
+                {step.time && (
+                  <div style={{
+                    borderTop: `1px solid ${tw.rule}`,
+                    paddingTop: '14px',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                  }}>
+                    <span style={{ fontFamily: mono, fontSize: '9.5px', letterSpacing: '0.18em', textTransform: 'uppercase', color: tw.inkFaint, fontWeight: 500 }}>
+                      {m.timelineLabel}
+                    </span>
+                    <span style={{ fontFamily: mono, fontSize: '11px', color: tw.inkSub, letterSpacing: '0.04em' }}>
+                      {step.time}
+                    </span>
+                  </div>
+                )}
               </div>
             )
           })}
